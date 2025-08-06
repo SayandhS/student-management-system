@@ -1,0 +1,7 @@
+[
+  { "name": "Alice Johnson", "paid": 20000, "due": 5000 },
+  { "name": "Bob Smith", "paid": 18000, "due": 7000 },
+  { "name": "Charlie Lee", "paid": 25000, "due": 0 },
+  { "name": "Diana Patel", "paid": 15000, "due": 10000 },
+  { "name": "Ethan Brown", "paid": 22000, "due": 3000 }
+]

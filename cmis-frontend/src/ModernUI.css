@@ -1,0 +1,119 @@
+body {
+  font-family: 'Inter', 'Segoe UI', Arial, sans-serif;
+  background: #f6f8fa;
+  margin: 0;
+  color: #222;
+  min-height: 100vh;
+  position: relative;
+}
+
+/* Remove the overlay */
+body::before {
+  content: none;
+}
+
+#root, .card, .table-container {
+  position: relative;
+  z-index: 1;
+}
+
+h2, h3 {
+  font-weight: 600;
+  color: #222;
+  margin-bottom: 1rem;
+}
+
+.card {
+  background: #fff;
+  border-radius: 16px;
+  box-shadow: 0 4px 24px rgba(60,72,88,0.08);
+  padding: 2rem;
+  margin: 2rem auto;
+  max-width: 420px;
+}
+
+input, select {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #e0e0e0;
+  border-radius: 8px;
+  margin-bottom: 1rem;
+  font-size: 1rem;
+  background: #f9f9f9;
+  transition: border 0.2s;
+}
+input:focus, select:focus {
+  border: 1.5px solid #1976d2;
+  outline: none;
+}
+
+button {
+  width: 100%;
+  padding: 12px;
+  background: linear-gradient(90deg, #1976d2 0%, #42a5f5 100%);
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  box-shadow: 0 2px 8px rgba(25,118,210,0.08);
+  transition: background 0.2s;
+}
+button:hover {
+  background: linear-gradient(90deg, #1565c0 0%, #1976d2 100%);
+}
+
+.table-container {
+  background: #fff;
+  border-radius: 16px;
+  box-shadow: 0 4px 24px rgba(60,72,88,0.08);
+  padding: 2rem;
+  margin: 2rem auto;
+  max-width: 700px;
+}
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 1rem;
+}
+th, td {
+  border: 1px solid #e0e0e0;
+  padding: 12px;
+  text-align: left;
+}
+th {
+  background: #f6f8fa;
+  font-weight: 600;
+}
+tr:nth-child(even) {
+  background: #f9f9f9;
+}
+.link-btn {
+  display: inline-block;
+  margin: 0.5rem 0;
+  padding: 10px 20px;
+  background: #fff;
+  color: #1976d2;
+  border: 1.5px solid #1976d2;
+  border-radius: 8px;
+  text-decoration: none;
+  font-weight: 500;
+  transition: background 0.2s, color 0.2s;
+}
+.link-btn:hover {
+  background: #1976d2;
+  color: #fff;
+}
+.logout-btn {
+  background: linear-gradient(90deg, #d32f2f 0%, #f44336 100%);
+  margin-top: 1.5rem;
+}
+.error {
+  color: #d32f2f;
+  margin-bottom: 1rem;
+}
+.success {
+  color: #388e3c;
+  margin-bottom: 1rem;
+}
